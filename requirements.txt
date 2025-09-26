@@ -1,0 +1,7 @@
+
+Django==5.0.6
+fundus==0.3.4
+readability-lxml==0.8.1
+requests==2.32.3
+lxml==5.3.0
+beautifulsoup4==4.12.3
